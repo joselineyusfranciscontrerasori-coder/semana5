@@ -1,0 +1,7 @@
+Las APIs podrían ayudar mucho a que las comunidades estén más conectadas.  
+Con una API bien hecha, los vecinos podrían reportar problemas del barrio en tiempo real.  
+Por ejemplo, si hay un hueco en la calle o falta luz, se manda una alerta y todos se enteran.  
+Así la información no se pierde en mensajes de WhatsApp que nadie lee después.  
+También serviría para compartir avisos de seguridad o actividades del colegio.  
+Todo quedaría organizado en un solo lugar y sería más fácil de consultar.  
+De esa forma las autoridades o los líderes podrían actuar más rápido

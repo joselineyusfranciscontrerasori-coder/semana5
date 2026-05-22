@@ -1,0 +1,8 @@
+ En http://localhost:3000 Me sale servidor activo
+
+En http://Localhost:3000/saludo Aparece Hola comunidad
+
+En http://localhost:3000/mensaje/juan Aparece un hola juan 
+
+básicamente en cada ruta me muestra lo que coloque en la terminal
+
